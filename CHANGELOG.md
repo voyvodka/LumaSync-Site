@@ -4,6 +4,16 @@ This is the changelog for the **marketing/docs site** at lumasync.app. The LumaS
 
 The site follows [Semantic Versioning](https://semver.org/) at its own cadence; bumping the LumaSync app submodule does not require bumping the site version.
 
+## [Unreleased]
+
+### Changed
+
+- **The note at the top of every page points to MondeSIM, the travel eSIM's new name.** It shows the MondeSIM logo and links to `mondesim.com/s/lumasync`; the license page, privacy notice and README name MondeSIM, and the privacy notice's effective date is 29 November 2026.
+
+### Build
+
+- **Dependencies are on their latest stable releases.** Astro 7.4.13, `@astrojs/mdx` 8.1.6, `@astrojs/sitemap` 3.7.6, Tailwind CSS 4.3.5, `marked` 18.3.0, DOMPurify 3.5.0, `isomorphic-dompurify` 4.9.0 and Prettier 3.10.1. The `@astrojs/language-server` pin moves to 2.17.3, which no longer reports phantom errors; TypeScript stays on 6.x because `@astrojs/check` does not support 7.x.
+
 ## [1.2.2] — 2026-11-03
 
 ### Changed
